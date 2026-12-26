@@ -8,6 +8,6 @@ Use the browser app with sample files only. The ABAP helper controls action avai
 
 Install the tagged source with abapGit in its own package. Use the paired -702 tag on older systems. Run `npm ci` and `npm test` on Node 22. Checks use synthetic data and transpiled ABAP. Target system activation remains unverified.
 
-[Open Output Manager](https://abap-documents.github.io/app-document-archive/output-manager/). Serve both web directories under their repository names on the same origin. Use node --test browser.test.mjs for state tests.
+[Open Output Manager](https://abap-documents.github.io/app-document-archive/output-manager/). The page in this repository only redirects there. `web/editor.mjs` and `web/vault.mjs` are the state of v0.1.0, no page loads them; changes belong in app-document-archive. `node --test browser.test.mjs` checks the redirect and the state table.
 
 Use Queue output on an approved archive revision. Simulate a failure, retry or confirm receipt here. The apps share an IndexedDB database with Studio. Search covers metadata and small text attachments, not binary PDF content. Browser storage can be cleared or modified by the user. Retention and actor names are demonstrations. No authentication, external mail, print jobs or legally binding receipts are provided. Export files and audit JSON before clearing local data.
